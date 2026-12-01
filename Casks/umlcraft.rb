@@ -2,8 +2,7 @@ cask "umlcraft" do
   version "0.26.2"
   sha256 "10357f7fc9430febf6e2a724331d98941176f6780cc96907b922ce33cd287686"
 
-  url "https://github.com/udvlp/UmlCraft/releases/download/v#{version}/UmlCraft-#{version}-macos-universal.dmg",
-      verified: "github.com/udvlp/UmlCraft/"
+  url "https://github.com/udvlp/UmlCraft/releases/download/v#{version}/UmlCraft-#{version}-macos-universal.dmg"
   name "UmlCraft"
   desc "UML modeling tool"
   homepage "https://umlcraft.com/"
