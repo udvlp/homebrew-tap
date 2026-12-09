@@ -1,8 +1,8 @@
 cask "paxon" do
-  version "4.0.4002"
-  sha256 "d348b9a0c2671b309d5d5ec4e805c45634f82db3253d6a039cebfbd3e2fe2b4b"
+  version "4.0.4003"
+  sha256 "cc4c912df4fc78e79b7054e1062e72e60e8e568afbb798f0d88b259bf84ed395"
 
-  url "https://github.com/udvlp/Paxon-NT/releases/download/v#{version}/Paxon-#{version.major_minor}.0.#{version.patch}-macos-universal.dmg"
+  url "https://github.com/udvlp/Paxon-NT/releases/download/v#{version}/Paxon-#{version}-macos-universal.dmg"
   name "Paxon NT"
   desc "Packet-radio terminal"
   homepage "https://www.paxon.app/"
