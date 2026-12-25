@@ -1,6 +1,6 @@
 cask "paxon" do
-  version "4.0.4053"
-  sha256 "5024a6126722690bfc96c19bbb63df1b9c4fdeb16964da6370d2e3176ee51406"
+  version "4.0.4054"
+  sha256 "d1115f900c22bc8ddbd12f147cfad8a01d411586f477cc70aeb6f826e1407798"
 
   url "https://github.com/udvlp/Paxon-NT/releases/download/v#{version}/Paxon-#{version}-macos-universal.dmg"
   name "Paxon NT"
