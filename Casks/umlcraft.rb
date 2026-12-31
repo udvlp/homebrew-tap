@@ -1,6 +1,6 @@
 cask "umlcraft" do
-  version "0.31.2"
-  sha256 "87ce72a3f410c086cec911fc560237d02beae6af164e21ac8e6ce3582573c171"
+  version "0.31.3"
+  sha256 "31bc5648a82ece159057320aa84f67820ead18e27ad939e3034b5f6ab1567e38"
 
   url "https://github.com/udvlp/UmlCraft/releases/download/v#{version}/UmlCraft-#{version}-macos-universal.dmg"
   name "UmlCraft"
